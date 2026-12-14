@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797259805149,
+      "tag": "0000_tighten_quiz_and_image_listing",
+      "breakpoints": true
+    }
+  ]
+}
